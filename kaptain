@@ -1,0 +1,411 @@
+{
+  "sourceUrl": "https://kaptain.stream/badges/studio/ticket.json",
+  "name": "Kaptain Ticket",
+  "groups": [
+    {
+      "id": "kaptain-ticket-picture",
+      "name": "Picture",
+      "color": "#00C886"
+    },
+    {
+      "id": "kaptain-ticket-sound",
+      "name": "Sound",
+      "color": "#F5B83D"
+    },
+    {
+      "id": "kaptain-ticket-source",
+      "name": "Source",
+      "color": "#4C7DFF"
+    },
+    {
+      "id": "kaptain-ticket-codec",
+      "name": "Codec",
+      "color": "#94A3B8"
+    },
+    {
+      "id": "kaptain-ticket-language",
+      "name": "Language",
+      "color": "#14B8A6"
+    },
+    {
+      "id": "kaptain-ticket-service",
+      "name": "Service",
+      "color": "#A855F7"
+    }
+  ],
+  "filters": [
+    {
+      "id": "kaptain-ticket-4k",
+      "groupId": "kaptain-ticket-picture",
+      "name": "4K",
+      "pattern": "(?i)(?<![a-z0-9])(?:2160p|4k|uhd)(?![a-z0-9])",
+      "imageURL": "https://kaptain.stream/badges/img/styles-v1/ticket/4k.png",
+      "isEnabled": true,
+      "tagColor": "#00000000",
+      "tagStyle": "",
+      "textColor": "",
+      "borderColor": "#00000000"
+    },
+    {
+      "id": "kaptain-ticket-1080p",
+      "groupId": "kaptain-ticket-picture",
+      "name": "1080p",
+      "pattern": "(?i)(?<![a-z0-9])(?:1080[pi])(?![a-z0-9])",
+      "imageURL": "https://kaptain.stream/badges/img/styles-v1/ticket/1080p.png",
+      "isEnabled": true,
+      "tagColor": "#00000000",
+      "tagStyle": "",
+      "textColor": "",
+      "borderColor": "#00000000"
+    },
+    {
+      "id": "kaptain-ticket-720p",
+      "groupId": "kaptain-ticket-picture",
+      "name": "720p",
+      "pattern": "(?i)(?<![a-z0-9])(?:720p)(?![a-z0-9])",
+      "imageURL": "https://kaptain.stream/badges/img/styles-v1/ticket/720p.png",
+      "isEnabled": false,
+      "tagColor": "#00000000",
+      "tagStyle": "",
+      "textColor": "",
+      "borderColor": "#00000000"
+    },
+    {
+      "id": "kaptain-ticket-hdr",
+      "groupId": "kaptain-ticket-picture",
+      "name": "HDR",
+      "pattern": "(?i)(?<![a-z0-9])(?:hdr(?:10)?)(?![a-z0-9+])",
+      "imageURL": "https://kaptain.stream/badges/img/styles-v1/ticket/hdr.png",
+      "isEnabled": true,
+      "tagColor": "#00000000",
+      "tagStyle": "",
+      "textColor": "",
+      "borderColor": "#00000000"
+    },
+    {
+      "id": "kaptain-ticket-hdr10plus",
+      "groupId": "kaptain-ticket-picture",
+      "name": "HDR10+",
+      "pattern": "(?i)(?<![a-z0-9])(?:hdr10(?:\\+|plus))(?![a-z0-9])",
+      "imageURL": "https://kaptain.stream/badges/img/styles-v1/ticket/hdr10plus.png",
+      "isEnabled": true,
+      "tagColor": "#00000000",
+      "tagStyle": "",
+      "textColor": "",
+      "borderColor": "#00000000"
+    },
+    {
+      "id": "kaptain-ticket-dv",
+      "groupId": "kaptain-ticket-picture",
+      "name": "Dolby Vision",
+      "pattern": "(?i)(?<![a-z0-9])(?:dv|dovi|dolby[ ._-]?vision)(?![a-z0-9])",
+      "imageURL": "https://kaptain.stream/badges/img/styles-v1/ticket/dv.png",
+      "isEnabled": false,
+      "tagColor": "#00000000",
+      "tagStyle": "",
+      "textColor": "",
+      "borderColor": "#00000000"
+    },
+    {
+      "id": "kaptain-ticket-imax",
+      "groupId": "kaptain-ticket-picture",
+      "name": "IMAX",
+      "pattern": "(?i)(?<![a-z0-9])(?:imax)(?![a-z0-9])",
+      "imageURL": "https://kaptain.stream/badges/img/styles-v1/ticket/imax.png",
+      "isEnabled": true,
+      "tagColor": "#00000000",
+      "tagStyle": "",
+      "textColor": "",
+      "borderColor": "#00000000"
+    },
+    {
+      "id": "kaptain-ticket-atmos",
+      "groupId": "kaptain-ticket-sound",
+      "name": "Dolby Atmos",
+      "pattern": "(?i)(?<![a-z0-9])(?:atmos)(?![a-z0-9])",
+      "imageURL": "https://kaptain.stream/badges/img/styles-v1/ticket/atmos.png",
+      "isEnabled": true,
+      "tagColor": "#00000000",
+      "tagStyle": "",
+      "textColor": "",
+      "borderColor": "#00000000"
+    },
+    {
+      "id": "kaptain-ticket-truehd",
+      "groupId": "kaptain-ticket-sound",
+      "name": "TrueHD",
+      "pattern": "(?i)(?<![a-z0-9])(?:true[ ._-]?hd)(?![a-z0-9])",
+      "imageURL": "https://kaptain.stream/badges/img/styles-v1/ticket/truehd.png",
+      "isEnabled": false,
+      "tagColor": "#00000000",
+      "tagStyle": "",
+      "textColor": "",
+      "borderColor": "#00000000"
+    },
+    {
+      "id": "kaptain-ticket-dtshdma",
+      "groupId": "kaptain-ticket-sound",
+      "name": "DTS-HD MA",
+      "pattern": "(?i)(?<![a-z0-9])(?:dts[ ._-]?hd[ ._-]?ma)(?![a-z0-9])",
+      "imageURL": "https://kaptain.stream/badges/img/styles-v1/ticket/dtshdma.png",
+      "isEnabled": false,
+      "tagColor": "#00000000",
+      "tagStyle": "",
+      "textColor": "",
+      "borderColor": "#00000000"
+    },
+    {
+      "id": "kaptain-ticket-dtsx",
+      "groupId": "kaptain-ticket-sound",
+      "name": "DTS:X",
+      "pattern": "(?i)(?<![a-z0-9])(?:dts[ ._:-]?x)(?![a-z0-9])",
+      "imageURL": "https://kaptain.stream/badges/img/styles-v1/ticket/dtsx.png",
+      "isEnabled": false,
+      "tagColor": "#00000000",
+      "tagStyle": "",
+      "textColor": "",
+      "borderColor": "#00000000"
+    },
+    {
+      "id": "kaptain-ticket-ddp",
+      "groupId": "kaptain-ticket-sound",
+      "name": "Dolby Digital Plus",
+      "pattern": "(?i)(?<![a-z0-9])(?:ddp|dd\\+|e[ ._-]?ac[ ._-]?3)(?![a-z])",
+      "imageURL": "https://kaptain.stream/badges/img/styles-v1/ticket/ddp.png",
+      "isEnabled": false,
+      "tagColor": "#00000000",
+      "tagStyle": "",
+      "textColor": "",
+      "borderColor": "#00000000"
+    },
+    {
+      "id": "kaptain-ticket-51",
+      "groupId": "kaptain-ticket-sound",
+      "name": "5.1 surround",
+      "pattern": "(?i)(?<![0-9])5[ .]1(?![0-9])",
+      "imageURL": "https://kaptain.stream/badges/img/styles-v1/ticket/51.png",
+      "isEnabled": true,
+      "tagColor": "#00000000",
+      "tagStyle": "",
+      "textColor": "",
+      "borderColor": "#00000000"
+    },
+    {
+      "id": "kaptain-ticket-71",
+      "groupId": "kaptain-ticket-sound",
+      "name": "7.1 surround",
+      "pattern": "(?i)(?<![0-9])7[ .]1(?![0-9])",
+      "imageURL": "https://kaptain.stream/badges/img/styles-v1/ticket/71.png",
+      "isEnabled": true,
+      "tagColor": "#00000000",
+      "tagStyle": "",
+      "textColor": "",
+      "borderColor": "#00000000"
+    },
+    {
+      "id": "kaptain-ticket-remux",
+      "groupId": "kaptain-ticket-source",
+      "name": "Remux",
+      "pattern": "(?i)(?<![a-z0-9])(?:remux)(?![a-z0-9])",
+      "imageURL": "https://kaptain.stream/badges/img/styles-v1/ticket/remux.png",
+      "isEnabled": true,
+      "tagColor": "#00000000",
+      "tagStyle": "",
+      "textColor": "",
+      "borderColor": "#00000000"
+    },
+    {
+      "id": "kaptain-ticket-bluray",
+      "groupId": "kaptain-ticket-source",
+      "name": "Blu-ray (not remux)",
+      "pattern": "(?i)^(?!.*remux)(?=.*(?<![a-z0-9])(?:blu[ ._-]?ray|bdrip|brrip)(?![a-z0-9]))",
+      "imageURL": "https://kaptain.stream/badges/img/styles-v1/ticket/bluray.png",
+      "isEnabled": true,
+      "tagColor": "#00000000",
+      "tagStyle": "",
+      "textColor": "",
+      "borderColor": "#00000000"
+    },
+    {
+      "id": "kaptain-ticket-webdl",
+      "groupId": "kaptain-ticket-source",
+      "name": "WEB-DL",
+      "pattern": "(?i)(?<![a-z0-9])(?:web[ ._-]?dl)(?![a-z0-9])",
+      "imageURL": "https://kaptain.stream/badges/img/styles-v1/ticket/webdl.png",
+      "isEnabled": false,
+      "tagColor": "#00000000",
+      "tagStyle": "",
+      "textColor": "",
+      "borderColor": "#00000000"
+    },
+    {
+      "id": "kaptain-ticket-webrip",
+      "groupId": "kaptain-ticket-source",
+      "name": "WEBRip",
+      "pattern": "(?i)(?<![a-z0-9])(?:web[ ._-]?rip)(?![a-z0-9])",
+      "imageURL": "https://kaptain.stream/badges/img/styles-v1/ticket/webrip.png",
+      "isEnabled": false,
+      "tagColor": "#00000000",
+      "tagStyle": "",
+      "textColor": "",
+      "borderColor": "#00000000"
+    },
+    {
+      "id": "kaptain-ticket-hevc",
+      "groupId": "kaptain-ticket-codec",
+      "name": "HEVC (x265)",
+      "pattern": "(?i)(?<![a-z0-9])(?:hevc|[xh]\\.?265)(?![a-z0-9])",
+      "imageURL": "https://kaptain.stream/badges/img/styles-v1/ticket/hevc.png",
+      "isEnabled": false,
+      "tagColor": "#00000000",
+      "tagStyle": "",
+      "textColor": "",
+      "borderColor": "#00000000"
+    },
+    {
+      "id": "kaptain-ticket-av1",
+      "groupId": "kaptain-ticket-codec",
+      "name": "AV1",
+      "pattern": "(?i)(?<![a-z0-9])(?:av1)(?![a-z0-9])",
+      "imageURL": "https://kaptain.stream/badges/img/styles-v1/ticket/av1.png",
+      "isEnabled": false,
+      "tagColor": "#00000000",
+      "tagStyle": "",
+      "textColor": "",
+      "borderColor": "#00000000"
+    },
+    {
+      "id": "kaptain-ticket-10bit",
+      "groupId": "kaptain-ticket-codec",
+      "name": "10-bit colour",
+      "pattern": "(?i)(?<![a-z0-9])(?:10[ ._-]?bit)(?![a-z0-9])",
+      "imageURL": "https://kaptain.stream/badges/img/styles-v1/ticket/10bit.png",
+      "isEnabled": false,
+      "tagColor": "#00000000",
+      "tagStyle": "",
+      "textColor": "",
+      "borderColor": "#00000000"
+    },
+    {
+      "id": "kaptain-ticket-dual",
+      "groupId": "kaptain-ticket-language",
+      "name": "Dual audio",
+      "pattern": "(?i)(?<![a-z0-9])(?:dual(?:[ ._-]?audio)?)(?![a-z0-9])",
+      "imageURL": "https://kaptain.stream/badges/img/styles-v1/ticket/dual.png",
+      "isEnabled": true,
+      "tagColor": "#00000000",
+      "tagStyle": "",
+      "textColor": "",
+      "borderColor": "#00000000"
+    },
+    {
+      "id": "kaptain-ticket-multi",
+      "groupId": "kaptain-ticket-language",
+      "name": "Multi language",
+      "pattern": "(?i)(?<![a-z0-9])(?:multi(?:[ ._-]?audio)?)(?![a-z0-9])(?![ ._-]?sub)",
+      "imageURL": "https://kaptain.stream/badges/img/styles-v1/ticket/multi.png",
+      "isEnabled": true,
+      "tagColor": "#00000000",
+      "tagStyle": "",
+      "textColor": "",
+      "borderColor": "#00000000"
+    },
+    {
+      "id": "kaptain-ticket-sub",
+      "groupId": "kaptain-ticket-language",
+      "name": "Subtitled",
+      "pattern": "(?i)(?<![a-z0-9])(?:subbed|subs?)(?![a-z0-9])",
+      "imageURL": "https://kaptain.stream/badges/img/styles-v1/ticket/sub.png",
+      "isEnabled": true,
+      "tagColor": "#00000000",
+      "tagStyle": "",
+      "textColor": "",
+      "borderColor": "#00000000"
+    },
+    {
+      "id": "kaptain-ticket-dub",
+      "groupId": "kaptain-ticket-language",
+      "name": "Dubbed",
+      "pattern": "(?i)(?<![a-z0-9])(?:dubbed|dub)(?![a-z0-9])",
+      "imageURL": "https://kaptain.stream/badges/img/styles-v1/ticket/dub.png",
+      "isEnabled": true,
+      "tagColor": "#00000000",
+      "tagStyle": "",
+      "textColor": "",
+      "borderColor": "#00000000"
+    },
+    {
+      "id": "kaptain-ticket-batch",
+      "groupId": "kaptain-ticket-source",
+      "name": "Batch (whole season)",
+      "pattern": "(?i)(?<![a-z0-9])(?:batch)(?![a-z0-9])",
+      "imageURL": "https://kaptain.stream/badges/img/styles-v1/ticket/batch.png",
+      "isEnabled": false,
+      "tagColor": "#00000000",
+      "tagStyle": "",
+      "textColor": "",
+      "borderColor": "#00000000"
+    },
+    {
+      "id": "kaptain-ticket-netflix",
+      "groupId": "kaptain-ticket-service",
+      "name": "Netflix",
+      "pattern": "(?i)(?<![a-z0-9])(?:nf|netflix)(?![a-z0-9])",
+      "imageURL": "https://kaptain.stream/badges/img/styles-v1/ticket/netflix.png",
+      "isEnabled": true,
+      "tagColor": "#00000000",
+      "tagStyle": "",
+      "textColor": "",
+      "borderColor": "#00000000"
+    },
+    {
+      "id": "kaptain-ticket-amazon",
+      "groupId": "kaptain-ticket-service",
+      "name": "Prime Video",
+      "pattern": "(?i)(?<![a-z0-9])(?:amzn|amazon)(?![a-z0-9])",
+      "imageURL": "https://kaptain.stream/badges/img/styles-v1/ticket/amazon.png",
+      "isEnabled": true,
+      "tagColor": "#00000000",
+      "tagStyle": "",
+      "textColor": "",
+      "borderColor": "#00000000"
+    },
+    {
+      "id": "kaptain-ticket-disney",
+      "groupId": "kaptain-ticket-service",
+      "name": "Disney+",
+      "pattern": "(?i)(?<![a-z0-9])(?:dsnp|disney)(?![a-z0-9])",
+      "imageURL": "https://kaptain.stream/badges/img/styles-v1/ticket/disney.png",
+      "isEnabled": true,
+      "tagColor": "#00000000",
+      "tagStyle": "",
+      "textColor": "",
+      "borderColor": "#00000000"
+    },
+    {
+      "id": "kaptain-ticket-max",
+      "groupId": "kaptain-ticket-service",
+      "name": "Max (HBO)",
+      "pattern": "(?i)(?<![a-z0-9])(?:hmax|hbo(?:[ ._-]?max)?|max(?=[ ._-]?web))(?![a-z0-9])",
+      "imageURL": "https://kaptain.stream/badges/img/styles-v1/ticket/max.png",
+      "isEnabled": true,
+      "tagColor": "#00000000",
+      "tagStyle": "",
+      "textColor": "",
+      "borderColor": "#00000000"
+    },
+    {
+      "id": "kaptain-ticket-appletv",
+      "groupId": "kaptain-ticket-service",
+      "name": "Apple TV+",
+      "pattern": "(?i)(?<![a-z0-9])(?:atvp|apple[ ._-]?tv(?:\\+|plus)?)(?![a-z0-9])",
+      "imageURL": "https://kaptain.stream/badges/img/styles-v1/ticket/appletv.png",
+      "isEnabled": true,
+      "tagColor": "#00000000",
+      "tagStyle": "",
+      "textColor": "",
+      "borderColor": "#00000000"
+    }
+  ],
+  "style": "ticket"
+}
